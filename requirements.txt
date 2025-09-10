@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+aiohttp
+websocket-client
+transformers
+torch
